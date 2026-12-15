@@ -74,7 +74,3 @@ The verified batch runs on a single Linux host. Reuse across machines depends
 on matching runtime versions. The upstream building model remains a research
 prototype with limited recall. The recovery benchmark tests runner behavior
 independently of its scientific accuracy.
-
-This project exercises the repeatable, auditable satellite inference workflow
-in the [Bear Systems Geospatial Data Scientist
-posting](https://bearsystems.in/careers/geospatial-data-scientist).

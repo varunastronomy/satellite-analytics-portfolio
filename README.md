@@ -1,6 +1,6 @@
 # Satellite analytics portfolio
 
-Two Python projects developed for the [Bear Systems Geospatial Data Scientist role](https://bearsystems.in/careers/geospatial-data-scientist).
+Two Python projects for satellite image classification and repeatable geospatial inference.
 
 | Project | What you can run |
 | --- | --- |
@@ -9,7 +9,7 @@ Two Python projects developed for the [Bear Systems Geospatial Data Scientist ro
 
 ## Run the included Sentinel batch
 
-Use Python 3.12. Download [the trained model](https://github.com/varunastronomy/bear-systems-satellite-portfolio/releases/download/v0.1.0/urban-form.joblib)
+Use Python 3.12. Download [the trained model](https://github.com/varunastronomy/satellite-analytics-portfolio/releases/download/v0.1.0/urban-form.joblib)
 to `02-urban-form-mapping/evidence/urban-form.joblib`. Its SHA-256 is recorded
 in the [benchmark metrics](02-urban-form-mapping/evidence/metrics.json).
 

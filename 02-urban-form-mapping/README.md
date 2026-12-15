@@ -43,7 +43,7 @@ threshold retain top candidates and send the patch for review.
 Use Python 3.12 with scikit-learn 1.8.0, the version used to produce the
 trained model. The sample rasters are included. The local project includes
 the weights under `evidence/`. For a GitHub clone, download `urban-form.joblib` from the
-[model release](https://github.com/varunastronomy/bear-systems-satellite-portfolio/releases/tag/v0.1.0)
+[model release](https://github.com/varunastronomy/satellite-analytics-portfolio/releases/tag/v0.1.0)
 and place it in `evidence/`. Its SHA-256 is recorded in the benchmark metrics.
 
 ```bash
