@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "jobs": [
+    {
+      "id": "guangzhou-paired",
+      "kind": "urban_form",
+      "sentinel1": "../../02-urban-form-mapping/samples/guangzhou-s1.tif",
+      "sentinel2": "../../02-urban-form-mapping/samples/guangzhou-s2.tif",
+      "weights": "../../02-urban-form-mapping/evidence/urban-form.joblib"
+    },
+    {
+      "id": "santiago-radar",
+      "kind": "urban_form",
+      "sentinel1": "../../02-urban-form-mapping/samples/santiago-s1.tif",
+      "weights": "../../02-urban-form-mapping/evidence/urban-form.joblib"
+    },
+    {
+      "id": "sydney-paired",
+      "kind": "urban_form",
+      "sentinel1": "../../02-urban-form-mapping/samples/sydney-s1.tif",
+      "sentinel2": "../../02-urban-form-mapping/samples/sydney-s2.tif",
+      "weights": "../../02-urban-form-mapping/evidence/urban-form.joblib"
+    },
+    {
+      "id": "monthly-building-replay",
+      "kind": "building_change",
+      "manifest": "../../01-monthly-building-change-monitor/runs/example-input.json",
+      "weights": "../../01-monthly-building-change-monitor/evidence/model.npz",
+      "policy": "../../01-monthly-building-change-monitor/evidence/policy.json",
+      "hotspot_policy": "../../01-monthly-building-change-monitor/evidence/hotspot_policy.json"
+    }
+  ]
+}

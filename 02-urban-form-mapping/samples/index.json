@@ -1,0 +1,62 @@
+[
+  {
+    "city": "guangzhou",
+    "source_id": 352397,
+    "label": 9,
+    "epsg": 32649,
+    "lon": 113.47817438686359,
+    "lat": 23.121577380976305,
+    "s1": "guangzhou-s1.tif",
+    "s2": "guangzhou-s2.tif"
+  },
+  {
+    "city": "moscow",
+    "source_id": 352368,
+    "label": 4,
+    "epsg": 32637,
+    "lon": 37.5884579157602,
+    "lat": 55.60126904575703,
+    "s1": "moscow-s1.tif",
+    "s2": "moscow-s2.tif"
+  },
+  {
+    "city": "nairobi",
+    "source_id": 352370,
+    "label": 5,
+    "epsg": 32737,
+    "lon": 36.769323059169345,
+    "lat": -1.2509176416893686,
+    "s1": "nairobi-s1.tif",
+    "s2": "nairobi-s2.tif"
+  },
+  {
+    "city": "sanfrancisco",
+    "source_id": 352372,
+    "label": 16,
+    "epsg": 32610,
+    "lon": -122.53042426717592,
+    "lat": 37.70744002028686,
+    "s1": "sanfrancisco-s1.tif",
+    "s2": "sanfrancisco-s2.tif"
+  },
+  {
+    "city": "santiago",
+    "source_id": 352371,
+    "label": 13,
+    "epsg": 32719,
+    "lon": -70.81251002381347,
+    "lat": -33.30857970819483,
+    "s1": "santiago-s1.tif",
+    "s2": "santiago-s2.tif"
+  },
+  {
+    "city": "sydney",
+    "source_id": 352386,
+    "label": 8,
+    "epsg": 32756,
+    "lon": 150.79610938713392,
+    "lat": -33.665660014478576,
+    "s1": "sydney-s1.tif",
+    "s2": "sydney-s2.tif"
+  }
+]

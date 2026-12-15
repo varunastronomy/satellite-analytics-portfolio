@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "jobs": [
+    {
+      "id": "guangzhou-paired",
+      "kind": "urban_form",
+      "sentinel1": "../../02-urban-form-mapping/samples/guangzhou-s1.tif",
+      "sentinel2": "../../02-urban-form-mapping/samples/guangzhou-s2.tif",
+      "weights": "../../02-urban-form-mapping/evidence/urban-form.joblib"
+    },
+    {
+      "id": "santiago-radar",
+      "kind": "urban_form",
+      "sentinel1": "../../02-urban-form-mapping/samples/santiago-s1.tif",
+      "weights": "../../02-urban-form-mapping/evidence/urban-form.joblib"
+    },
+    {
+      "id": "sydney-paired",
+      "kind": "urban_form",
+      "sentinel1": "../../02-urban-form-mapping/samples/sydney-s1.tif",
+      "sentinel2": "../../02-urban-form-mapping/samples/sydney-s2.tif",
+      "weights": "../../02-urban-form-mapping/evidence/urban-form.joblib"
+    }
+  ]
+}

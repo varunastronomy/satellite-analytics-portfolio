@@ -1,0 +1,322 @@
+{
+  "artifact_checksums_equal_clean_and_resumed": true,
+  "changed_job_id": "guangzhou-paired",
+  "changed_job_switch": "radar",
+  "clean": {
+    "cache_hits": 0,
+    "failed": 0,
+    "jobs": [
+      {
+        "artifacts": {
+          "patch.geojson": "733eb49dc5375b19ef596bd4248a97e98273f3f395ffcb8978c5d16c8df0c7cb",
+          "prediction.json": "5429c32872e290d1d7621e3d4ae184096e61efcfdb05a3be0cc078ed4b3c183a"
+        },
+        "directory": "cache/b33376cb0e471cb642549fcde221fd281deec66dd69fac8123ce547537ef6dbc",
+        "fingerprint": "b33376cb0e471cb642549fcde221fd281deec66dd69fac8123ce547537ef6dbc",
+        "id": "guangzhou-paired",
+        "recovered": false,
+        "seconds": 6.131747,
+        "state": "processed"
+      },
+      {
+        "artifacts": {
+          "patch.geojson": "6005b30df29e34dcc6a647640a4430dd56e03f43b93fd943440df0a5cdbbdecc",
+          "prediction.json": "ae8789fd49dd51ab463c7ecbf6aba019d08ff65106b17c147cb57e9088da6913"
+        },
+        "directory": "cache/ab6d79d2e4c644b60087f31e3ab64ad75c0d0b743dfe4dc0b274c21ee3764e2d",
+        "fingerprint": "ab6d79d2e4c644b60087f31e3ab64ad75c0d0b743dfe4dc0b274c21ee3764e2d",
+        "id": "santiago-radar",
+        "recovered": false,
+        "seconds": 3.77229,
+        "state": "processed"
+      },
+      {
+        "artifacts": {
+          "patch.geojson": "81e2758fda7bc7d179d3069e96fadb55612b5e9808a30f56e9fb40385ea93b15",
+          "prediction.json": "0c91d937bf9eccd28c79cfca0d3d945d0c96610fdfc93f00e5e6a24c5cc16f9f"
+        },
+        "directory": "cache/5ab167a36891c7371ab99d61a7e5099fc6699bd7c461b33e78be4d3e6dc2b996",
+        "fingerprint": "5ab167a36891c7371ab99d61a7e5099fc6699bd7c461b33e78be4d3e6dc2b996",
+        "id": "sydney-paired",
+        "recovered": false,
+        "seconds": 4.288237,
+        "state": "processed"
+      },
+      {
+        "artifacts": {
+          "alerts.geojson": "70db7996d390f37bcb877659017c2d7ba90ea6b69d0a1650bdfe7f34c7b2de74",
+          "hotspots.geojson": "f8b2a0b41a345ff9dbc75584d02c4ee90a58b3ea55ceec090613d40dc95bbfe0",
+          "observations.csv": "3b1bee8f3766988ddbe40b96c60c647b452e57005a27a1bf00ebc549ec64c1ac",
+          "receipt.json": "5be75beb9fcbdd9ecde5db64f4897b3fd5d91818f649a686006d54e0742ef5c1"
+        },
+        "directory": "cache/4286d4b545f9d5f3adc68501203830d6f3fdab1f0250689f53fd044b61a463c7",
+        "fingerprint": "4286d4b545f9d5f3adc68501203830d6f3fdab1f0250689f53fd044b61a463c7",
+        "id": "monthly-building-replay",
+        "recovered": false,
+        "seconds": 13.114767,
+        "state": "processed"
+      }
+    ],
+    "manifest_sha256": "ff942639d407b3afb5ba4802c8d79e41342edf0090f3b2e9029f3fa02ab66a41",
+    "peak_rss_mib_linux": 1298.3125,
+    "processed": 4,
+    "processed_jobs_per_second": 0.14638938242938918,
+    "runtime": {
+      "dependencies": {
+        "joblib": "1.5.3",
+        "numpy": "2.4.4",
+        "pyproj": "3.8.0",
+        "rasterio": "1.5.2",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.17.1",
+        "shapely": "2.2.0",
+        "torch": "2.12.0"
+      },
+      "python": "3.12.3",
+      "runner_code": {
+        "__init__.py": "7a09a6a5275ebed3b853285e561200c9c6aa8049cb665deda0dd319f369cc878",
+        "adapters.py": "a9f1c4cd76d05c275146d2501e470cf6b9a0af44d598ca0371f4dd60425ebb09",
+        "batch.py": "c351d89e8cb56338163b9be235b7607e96448ad217d724f7520c192031c96409"
+      }
+    },
+    "schema_version": 1,
+    "wall_seconds": 27.324386
+  },
+  "interruption": {
+    "completed_cache_records": 1,
+    "last_completed_job": "guangzhou-paired",
+    "signal": 15
+  },
+  "one_input_changed": {
+    "cache_hits": 3,
+    "failed": 0,
+    "jobs": [
+      {
+        "artifacts": {
+          "patch.geojson": "20236f60dd628058d2646305362246f61d2c0602f08802636f3dedd4b1479cc8",
+          "prediction.json": "070c429867860332384f08bb329f6ec7ff30052d974c6d2bb866762b9b1596ac"
+        },
+        "directory": "cache/1fa35efdcf35012ce96a658eb275ab21fa1babe45f8fa8adc0df29a2d6a78333",
+        "fingerprint": "1fa35efdcf35012ce96a658eb275ab21fa1babe45f8fa8adc0df29a2d6a78333",
+        "id": "guangzhou-paired",
+        "recovered": false,
+        "seconds": 6.269284,
+        "state": "processed"
+      },
+      {
+        "artifacts": {
+          "patch.geojson": "6005b30df29e34dcc6a647640a4430dd56e03f43b93fd943440df0a5cdbbdecc",
+          "prediction.json": "ae8789fd49dd51ab463c7ecbf6aba019d08ff65106b17c147cb57e9088da6913"
+        },
+        "directory": "cache/ab6d79d2e4c644b60087f31e3ab64ad75c0d0b743dfe4dc0b274c21ee3764e2d",
+        "fingerprint": "ab6d79d2e4c644b60087f31e3ab64ad75c0d0b743dfe4dc0b274c21ee3764e2d",
+        "id": "santiago-radar",
+        "seconds": 0.523455,
+        "state": "cache_hit"
+      },
+      {
+        "artifacts": {
+          "patch.geojson": "81e2758fda7bc7d179d3069e96fadb55612b5e9808a30f56e9fb40385ea93b15",
+          "prediction.json": "0c91d937bf9eccd28c79cfca0d3d945d0c96610fdfc93f00e5e6a24c5cc16f9f"
+        },
+        "directory": "cache/5ab167a36891c7371ab99d61a7e5099fc6699bd7c461b33e78be4d3e6dc2b996",
+        "fingerprint": "5ab167a36891c7371ab99d61a7e5099fc6699bd7c461b33e78be4d3e6dc2b996",
+        "id": "sydney-paired",
+        "seconds": 0.48594,
+        "state": "cache_hit"
+      },
+      {
+        "artifacts": {
+          "alerts.geojson": "70db7996d390f37bcb877659017c2d7ba90ea6b69d0a1650bdfe7f34c7b2de74",
+          "hotspots.geojson": "f8b2a0b41a345ff9dbc75584d02c4ee90a58b3ea55ceec090613d40dc95bbfe0",
+          "observations.csv": "3b1bee8f3766988ddbe40b96c60c647b452e57005a27a1bf00ebc549ec64c1ac",
+          "receipt.json": "5be75beb9fcbdd9ecde5db64f4897b3fd5d91818f649a686006d54e0742ef5c1"
+        },
+        "directory": "cache/4286d4b545f9d5f3adc68501203830d6f3fdab1f0250689f53fd044b61a463c7",
+        "fingerprint": "4286d4b545f9d5f3adc68501203830d6f3fdab1f0250689f53fd044b61a463c7",
+        "id": "monthly-building-replay",
+        "seconds": 0.131519,
+        "state": "cache_hit"
+      }
+    ],
+    "manifest_sha256": "8888b25c5c044b70be802b36ad067038e24f03053c26fe32bc21702c986c2990",
+    "peak_rss_mib_linux": 1291.625,
+    "processed": 1,
+    "processed_jobs_per_second": 0.1347179222499255,
+    "runtime": {
+      "dependencies": {
+        "joblib": "1.5.3",
+        "numpy": "2.4.4",
+        "pyproj": "3.8.0",
+        "rasterio": "1.5.2",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.17.1",
+        "shapely": "2.2.0",
+        "torch": "2.12.0"
+      },
+      "python": "3.12.3",
+      "runner_code": {
+        "__init__.py": "7a09a6a5275ebed3b853285e561200c9c6aa8049cb665deda0dd319f369cc878",
+        "adapters.py": "a9f1c4cd76d05c275146d2501e470cf6b9a0af44d598ca0371f4dd60425ebb09",
+        "batch.py": "c351d89e8cb56338163b9be235b7607e96448ad217d724f7520c192031c96409"
+      }
+    },
+    "schema_version": 1,
+    "wall_seconds": 7.422917
+  },
+  "resumed": {
+    "cache_hits": 1,
+    "failed": 0,
+    "jobs": [
+      {
+        "artifacts": {
+          "patch.geojson": "733eb49dc5375b19ef596bd4248a97e98273f3f395ffcb8978c5d16c8df0c7cb",
+          "prediction.json": "5429c32872e290d1d7621e3d4ae184096e61efcfdb05a3be0cc078ed4b3c183a"
+        },
+        "directory": "cache/b33376cb0e471cb642549fcde221fd281deec66dd69fac8123ce547537ef6dbc",
+        "fingerprint": "b33376cb0e471cb642549fcde221fd281deec66dd69fac8123ce547537ef6dbc",
+        "id": "guangzhou-paired",
+        "seconds": 0.487419,
+        "state": "cache_hit"
+      },
+      {
+        "artifacts": {
+          "patch.geojson": "6005b30df29e34dcc6a647640a4430dd56e03f43b93fd943440df0a5cdbbdecc",
+          "prediction.json": "ae8789fd49dd51ab463c7ecbf6aba019d08ff65106b17c147cb57e9088da6913"
+        },
+        "directory": "cache/ab6d79d2e4c644b60087f31e3ab64ad75c0d0b743dfe4dc0b274c21ee3764e2d",
+        "fingerprint": "ab6d79d2e4c644b60087f31e3ab64ad75c0d0b743dfe4dc0b274c21ee3764e2d",
+        "id": "santiago-radar",
+        "recovered": false,
+        "seconds": 6.057467,
+        "state": "processed"
+      },
+      {
+        "artifacts": {
+          "patch.geojson": "81e2758fda7bc7d179d3069e96fadb55612b5e9808a30f56e9fb40385ea93b15",
+          "prediction.json": "0c91d937bf9eccd28c79cfca0d3d945d0c96610fdfc93f00e5e6a24c5cc16f9f"
+        },
+        "directory": "cache/5ab167a36891c7371ab99d61a7e5099fc6699bd7c461b33e78be4d3e6dc2b996",
+        "fingerprint": "5ab167a36891c7371ab99d61a7e5099fc6699bd7c461b33e78be4d3e6dc2b996",
+        "id": "sydney-paired",
+        "recovered": false,
+        "seconds": 4.198145,
+        "state": "processed"
+      },
+      {
+        "artifacts": {
+          "alerts.geojson": "70db7996d390f37bcb877659017c2d7ba90ea6b69d0a1650bdfe7f34c7b2de74",
+          "hotspots.geojson": "f8b2a0b41a345ff9dbc75584d02c4ee90a58b3ea55ceec090613d40dc95bbfe0",
+          "observations.csv": "3b1bee8f3766988ddbe40b96c60c647b452e57005a27a1bf00ebc549ec64c1ac",
+          "receipt.json": "5be75beb9fcbdd9ecde5db64f4897b3fd5d91818f649a686006d54e0742ef5c1"
+        },
+        "directory": "cache/4286d4b545f9d5f3adc68501203830d6f3fdab1f0250689f53fd044b61a463c7",
+        "fingerprint": "4286d4b545f9d5f3adc68501203830d6f3fdab1f0250689f53fd044b61a463c7",
+        "id": "monthly-building-replay",
+        "recovered": false,
+        "seconds": 11.777832,
+        "state": "processed"
+      }
+    ],
+    "manifest_sha256": "ff942639d407b3afb5ba4802c8d79e41342edf0090f3b2e9029f3fa02ab66a41",
+    "peak_rss_mib_linux": 1297.77734375,
+    "processed": 3,
+    "processed_jobs_per_second": 0.1331331494069169,
+    "runtime": {
+      "dependencies": {
+        "joblib": "1.5.3",
+        "numpy": "2.4.4",
+        "pyproj": "3.8.0",
+        "rasterio": "1.5.2",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.17.1",
+        "shapely": "2.2.0",
+        "torch": "2.12.0"
+      },
+      "python": "3.12.3",
+      "runner_code": {
+        "__init__.py": "7a09a6a5275ebed3b853285e561200c9c6aa8049cb665deda0dd319f369cc878",
+        "adapters.py": "a9f1c4cd76d05c275146d2501e470cf6b9a0af44d598ca0371f4dd60425ebb09",
+        "batch.py": "c351d89e8cb56338163b9be235b7607e96448ad217d724f7520c192031c96409"
+      }
+    },
+    "schema_version": 1,
+    "wall_seconds": 22.533832
+  },
+  "unchanged_rerun": {
+    "cache_hits": 4,
+    "failed": 0,
+    "jobs": [
+      {
+        "artifacts": {
+          "patch.geojson": "733eb49dc5375b19ef596bd4248a97e98273f3f395ffcb8978c5d16c8df0c7cb",
+          "prediction.json": "5429c32872e290d1d7621e3d4ae184096e61efcfdb05a3be0cc078ed4b3c183a"
+        },
+        "directory": "cache/b33376cb0e471cb642549fcde221fd281deec66dd69fac8123ce547537ef6dbc",
+        "fingerprint": "b33376cb0e471cb642549fcde221fd281deec66dd69fac8123ce547537ef6dbc",
+        "id": "guangzhou-paired",
+        "seconds": 0.49677,
+        "state": "cache_hit"
+      },
+      {
+        "artifacts": {
+          "patch.geojson": "6005b30df29e34dcc6a647640a4430dd56e03f43b93fd943440df0a5cdbbdecc",
+          "prediction.json": "ae8789fd49dd51ab463c7ecbf6aba019d08ff65106b17c147cb57e9088da6913"
+        },
+        "directory": "cache/ab6d79d2e4c644b60087f31e3ab64ad75c0d0b743dfe4dc0b274c21ee3764e2d",
+        "fingerprint": "ab6d79d2e4c644b60087f31e3ab64ad75c0d0b743dfe4dc0b274c21ee3764e2d",
+        "id": "santiago-radar",
+        "seconds": 0.478479,
+        "state": "cache_hit"
+      },
+      {
+        "artifacts": {
+          "patch.geojson": "81e2758fda7bc7d179d3069e96fadb55612b5e9808a30f56e9fb40385ea93b15",
+          "prediction.json": "0c91d937bf9eccd28c79cfca0d3d945d0c96610fdfc93f00e5e6a24c5cc16f9f"
+        },
+        "directory": "cache/5ab167a36891c7371ab99d61a7e5099fc6699bd7c461b33e78be4d3e6dc2b996",
+        "fingerprint": "5ab167a36891c7371ab99d61a7e5099fc6699bd7c461b33e78be4d3e6dc2b996",
+        "id": "sydney-paired",
+        "seconds": 0.465703,
+        "state": "cache_hit"
+      },
+      {
+        "artifacts": {
+          "alerts.geojson": "70db7996d390f37bcb877659017c2d7ba90ea6b69d0a1650bdfe7f34c7b2de74",
+          "hotspots.geojson": "f8b2a0b41a345ff9dbc75584d02c4ee90a58b3ea55ceec090613d40dc95bbfe0",
+          "observations.csv": "3b1bee8f3766988ddbe40b96c60c647b452e57005a27a1bf00ebc549ec64c1ac",
+          "receipt.json": "5be75beb9fcbdd9ecde5db64f4897b3fd5d91818f649a686006d54e0742ef5c1"
+        },
+        "directory": "cache/4286d4b545f9d5f3adc68501203830d6f3fdab1f0250689f53fd044b61a463c7",
+        "fingerprint": "4286d4b545f9d5f3adc68501203830d6f3fdab1f0250689f53fd044b61a463c7",
+        "id": "monthly-building-replay",
+        "seconds": 0.128433,
+        "state": "cache_hit"
+      }
+    ],
+    "manifest_sha256": "ff942639d407b3afb5ba4802c8d79e41342edf0090f3b2e9029f3fa02ab66a41",
+    "peak_rss_mib_linux": 21.4375,
+    "processed": 0,
+    "processed_jobs_per_second": 0.0,
+    "runtime": {
+      "dependencies": {
+        "joblib": "1.5.3",
+        "numpy": "2.4.4",
+        "pyproj": "3.8.0",
+        "rasterio": "1.5.2",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.17.1",
+        "shapely": "2.2.0",
+        "torch": "2.12.0"
+      },
+      "python": "3.12.3",
+      "runner_code": {
+        "__init__.py": "7a09a6a5275ebed3b853285e561200c9c6aa8049cb665deda0dd319f369cc878",
+        "adapters.py": "a9f1c4cd76d05c275146d2501e470cf6b9a0af44d598ca0371f4dd60425ebb09",
+        "batch.py": "c351d89e8cb56338163b9be235b7607e96448ad217d724f7520c192031c96409"
+      }
+    },
+    "schema_version": 1,
+    "wall_seconds": 1.584315
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "python": "3.12.3",
+  "device": "CPU",
+  "fit_threads": 3,
+  "dependencies": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "rasterio": "1.5.2",
+    "affine": "3.0.1",
+    "pyarrow": "25.0.1",
+    "joblib": "1.5.3"
+  }
+}
